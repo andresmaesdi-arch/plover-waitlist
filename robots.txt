@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://andresmaesdi-arch.github.io/plover-waitlist/sitemap.xml
